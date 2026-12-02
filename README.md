@@ -62,3 +62,7 @@ python labels.py --dataset coco --subset data/coco/train.csv
 ```
 
 If supplying a complete training split in its original row order, use `--train full.csv` to recreate the 1% sample.
+
+## Acknowledgments
+
+I thank my advisor, [Mingjie Cai](https://grzy.hnu.edu.cn/site/index/caimingjie), for his support and guidance. Our team's [ISGroup website](https://hnu-mingjiecai.github.io/) lists more of our open-source research software.
